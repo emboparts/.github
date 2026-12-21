@@ -12,8 +12,11 @@ compliance, and consolidate several factories into one purchase order and one sh
 - [emboparts-specs](https://github.com/emboparts/emboparts-specs) — parameter tables for
   Φ30–Φ170 joint modules and the Linker Hand range, as JSON and CSV
 - [emboparts.com](https://emboparts.com) — selection tables, sizing guides and a hardware glossary
+- [emboparts.com/oem-odm](https://emboparts.com/oem-odm/) — OEM / ODM whole-machine customization:
+  7-DOF arms, wheeled humanoids and omnidirectional chassis built to a customer's drawing and brand,
+  contracted, reviewed and exported by EmboParts
 
 **Lines we publish full tables for** — Tongchuan (TC Drive / HarmoCore), Crabnova (Juxiedrive),
-EYOU, Ti5 Robotics, DAMIAO, Linkerbot.
+EYOU, Ti5 Robotics, DAMIAO, Motorevo, Synertech, Linkerbot.
 
 **Contact** — sales@emboparts.com · response within one business day
